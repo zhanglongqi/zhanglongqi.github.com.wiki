@@ -35,5 +35,6 @@ C coroutine的实现，基本大多是保存现场和恢复之类的过程。pyt
 这样，异步的数据读写动作，在我们的想像中就可以变为同步的。而我们知道同步模型会极大降低我们的编程负担。
 
 Reference:
+
 https://segmentfault.com/a/1190000001813992
 https://segmentfault.com/a/1190000001813992#articleHeader28
